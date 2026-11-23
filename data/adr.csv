@@ -1,0 +1,9 @@
+ID,Decision,Context,Options considered,Decision rationale,Status
+ADR-01,Configure or build the case core on a workflow platform,Encroachment needs custom stages and regulator exchange,Extend CRM; buy packaged product; workflow platform,Best fit and control; avoids CRM customisation,Proposed
+ADR-02,Single integration layer,Many surrounding systems,Point-to-point; integration layer,"One place for security, monitoring, reuse",Proposed
+ADR-03,Separate document repository for evidence,Retention and legal hold,Files in database; DMS,"Retention, audit, scale",Proposed
+ADR-04,Finance system remains system of record for invoices and payments,Avoid duplicate ledgers and tax risk,Invoice in platform; finance system,Single financial truth,Proposed
+ADR-05,Rules and SLAs as configuration,Many jurisdictions and regulators,Hard-coded; configuration,Change without release,Proposed
+ADR-06,Hosting follows data-residency policy,Sensitive evidence and personal data,Public cloud abroad; in-country,Compliance,Proposed
+ADR-07,Offline-first mobile capture,Poor connectivity in the field,Online-only; offline-first,Adoption and evidence quality,Proposed
+ADR-08,Artefacts as code in a versioned repository,"Paperless, traceable change",Office files; wiki; repository,Review by pull request; one source of truth,Accepted

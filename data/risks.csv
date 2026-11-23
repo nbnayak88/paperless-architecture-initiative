@@ -1,0 +1,13 @@
+ID,Risk,Likelihood (1-5),Impact (1-5),Score,Mitigation,Owner
+RK-01,Regulator interface not ready or not certified,3,5,15,Agree specification early; manual submission fallback,Regulatory Affairs
+RK-02,Business units do not agree a common process,3,5,15,Joint working group; wave-based rollout,Business owner
+RK-03,Asset and GIS data quality too low for validation,4,4,16,DQ baseline; steward fixes; tolerance rules,Data steward
+RK-04,Field users do not adopt mobile capture,3,4,12,Offline-first design; champions; pilot,Change lead
+RK-05,Finance integration delayed,3,4,12,Prioritise claim and payment APIs in wave 1,Finance head
+RK-06,Security or residency clearance delays go-live,2,5,10,Early security review; gate in plan,Security head
+RK-07,"User numbers unknown, so sizing and licensing wrong",4,3,12,Collect counts per unit before sizing,Delivery lead
+RK-08,Scope creep across units and regulators,4,3,12,Change control; MoSCoW; backlog governance,Business analyst
+RK-09,Legacy migration quality,3,4,12,Reconciliation; migration rehearsals,Data steward
+RK-10,Personal data breach,2,5,10,"Classification, field-level protection, monitoring",Security head
+RK-11,Key subject-matter experts unavailable,3,3,9,Named SMEs and backups in plan,Business owner
+RK-12,Benefits not measured,3,3,9,Baseline before go-live; benefit owner named,Business owner

@@ -1,0 +1,29 @@
+Entity,Attribute,Type,Mandatory,Rule / domain,Personal data,DQ dimension
+Case,CaseID,Identifier,Yes,Unique; system-generated; format [prefix-year-seq],No,Uniqueness
+Case,DetectedAt,Datetime (UTC),Yes,Not in the future; not before asset commissioning date,No,Validity
+Case,CaseType,Code,Yes,ReferenceCode list,No,Validity
+Case,Status,Code,Yes,Allowed transitions per workflow,No,Consistency
+Case,Latitude / Longitude,Decimal,Yes,Within operating area; valid CRS,No,Accuracy
+Case,OwnerQueue,Code,Yes,Derived by routing rule,No,Completeness
+Case,Description,Text,Yes,Min [20] characters,No,Completeness
+Party,PartyType,Code,Yes,Violator / Contractor / Owner,No,Validity
+Party,LegalName,Text,Yes,Matches registry where available,Yes,Accuracy
+Party,NationalOrTaxID,Text,Cond.,Format per country; masked in UI,Yes,Validity
+Party,Contact,Text,No,Valid e-mail or phone format,Yes,Validity
+Asset,AssetID,Identifier,Yes,Exists in asset / GIS system,No,Integrity
+Asset,AssetType,Code,Yes,ReferenceCode list,No,Validity
+Evidence,EvidenceID,Identifier,Yes,Unique,No,Uniqueness
+Evidence,CapturedAt,Datetime (UTC),Yes,From device timestamp; compared with case time,No,Timeliness
+Evidence,GeoTag,Point,Yes (photos),Within [x] m of case location,No,Accuracy
+Evidence,Hash,Text,Yes,Checksum computed on upload; detects tampering,No,Integrity
+CostAssessment,RestorationCost,Decimal,Yes,Computed from rate table version,No,Accuracy
+CostAssessment,LostBenefit,Decimal,Yes,Computed by rule,No,Accuracy
+CostAssessment,RateTableVersion,Text,Yes,Existing approved version,No,Consistency
+Claim,ClaimAmount,Decimal,Yes,Equals approved assessment,No,Consistency
+Claim,TaxTreatment,Code,Yes,Per jurisdiction setting,No,Validity
+Claim,InvoiceNumber,Text,Cond.,Written back from finance system,No,Integrity
+Payment,PaidAmount,Decimal,Yes,Not above outstanding balance,No,Validity
+Submission,SubmissionRef,Text,Yes,From regulator acknowledgement,No,Integrity
+Decision,DecisionCode,Code,Yes,Regulator code list,No,Validity
+AuditEvent,EventTime,Datetime (UTC),Yes,Server-generated; cannot be edited,No,Integrity
+AuditEvent,UserID,Identifier,Yes,Authenticated user,Yes,Integrity

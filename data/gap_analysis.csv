@@ -1,0 +1,11 @@
+Domain,Baseline (typical),Target,Gap,Closing work package
+Business,Different processes per unit,One standard process,Process standardisation,WP-02
+Business,No SLAs or inconsistent SLAs,Configured SLAs with escalation,SLA definition,"WP-02, WP-05"
+Data,"Several registers, spreadsheets","One case record, owned data","Consolidation, ownership","WP-03, WP-11"
+Data,Free-text locations and parties,Validated codes and geotags,"Reference data, validation",WP-03
+Application,Several disconnected tools,One case platform,Build or configure core,WP-05
+Application,No regulator exchange,Electronic submission,Gateway,WP-08
+Integration,Manual re-keying to finance,Automated claim and payment,Interfaces,"WP-04, WP-09"
+Technology,No mobile capture,Offline-first mobile,Mobile app,WP-06
+Security,Weak audit trail,"Immutable audit, RBAC",Audit and access design,WP-05
+People,Limited digital skills,Trained role-based users,"Training, champions","WP-07, WP-11"

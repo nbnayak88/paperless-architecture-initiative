@@ -1,0 +1,13 @@
+ID,Work package,Transition architecture,Phase / wave,Depends on,Deliverable
+WP-01,"Mobilise, governance and architecture vision",TA0 Baseline,Preliminary / A,None,"Charter, vision, principles, stakeholder plan"
+WP-02,Requirements baseline and process standard,TA0 Baseline,B / BA planning,WP-01,Approved BRD and process model
+WP-03,"Data model, glossary and DQ baseline",TA0 Baseline,C,WP-02,"Entity catalogue, dictionary, DQ baseline"
+WP-04,"Integration foundations (identity, asset/GIS, finance)",TA1 Core,D / wave 1,WP-03,"Working interfaces IF-01, 02, 03, 09"
+WP-05,"Case, workflow, rules and cost core",TA1 Core,E / wave 1,"WP-03, WP-04",Core platform in test
+WP-06,Mobile capture and evidence repository,TA1 Core,E / wave 1,WP-05,"Mobile app, DMS"
+WP-07,Pilot go-live in lead units,TA1 Core,F / wave 1,"WP-05, WP-06",Live in lead units; hypercare
+WP-08,Regulator gateway and readiness validation,TA2 Regulatory,wave 2,RK-01 closed,Electronic submission live
+WP-09,"Claims, collections and escalations",TA2 Regulatory,wave 2,WP-04,Claims and collections live
+WP-10,Dashboards and analytics,TA2 Regulatory,wave 2,WP-05,KPI dashboards
+WP-11,Roll-out to remaining units; retire legacy,TA3 Target,wave 3,WP-07..10,"Legacy read-only, then archived"
+WP-12,"Run, measure, improve",TA3 Target,G / H,WP-11,Benefit report; change log

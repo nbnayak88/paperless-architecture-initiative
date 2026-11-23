@@ -1,0 +1,17 @@
+L1 domain,L2 capability,Description,Target maturity (1-5),Supported by
+Case Lifecycle,Case registration,"Detect, record and classify cases",4,"C01, C13, C14"
+Case Lifecycle,Evidence management,"Capture, store and retain evidence",4,"C15, C13"
+Case Lifecycle,Assessment and costing,Calculate restoration and lost-benefit cost,4,C04
+Case Lifecycle,Approval and control,Delegated approvals and stage gates,4,C02
+Financial Recovery,Claim management,Raise claims and hand off to finance,4,"C06, C10"
+Financial Recovery,Collections,"Track, follow up and escalate unpaid claims",4,"C06, C08"
+Regulatory,Readiness validation,Check completeness before submission,5,C05
+Regulatory,Regulator exchange,"Submit, receive decisions, track appeals",4,C07
+Insight and Control,Performance reporting,KPIs and dashboards,4,C09
+Insight and Control,SLA and escalation,Time targets and automatic escalation,4,C08
+Insight and Control,Audit and assurance,Immutable audit trail,5,C12
+Data and Integration,Master and reference data,"Assets, locations, parties, code lists",4,"C03, C10"
+Data and Integration,Data quality management,"Rules, scoring and remediation",4,"C10, C09"
+Data and Integration,Integration management,"Interfaces, monitoring, error handling",4,C10
+Enablement,Identity and access,"Authentication, roles, delegation",4,C11
+Enablement,Change and training,Adoption and capability building,3,Change & Training

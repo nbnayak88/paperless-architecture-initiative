@@ -1,0 +1,9 @@
+Stage,Trigger / entry,Key activities,Stakeholders,Value item,Exit criterion
+1 Detect,"Report, patrol or monitoring alert","Verify, register, capture evidence","Field officer, case creator",Risk identified and evidenced,Case registered with mandatory data
+2 Validate and route,Case registered,"Classify, de-duplicate, assign owner",Reviewer,"Right owner, no duplicates",Case assigned to a queue
+3 Assess,Case assigned,Calculate cost and lost benefit,"Reviewer, approver",Defensible cost,Cost assessment approved
+4 Approve,Assessment ready,Review and approve or return,Approver,Governed decision,Case approved
+5 Claim,Case approved,Raise claim; finance issues invoice,Finance,Recoverable amount invoiced,Invoice issued within SLA
+6 Collect,Invoice issued,Follow up; record payment; escalate,Collections,Cash recovered,Settled or escalated
+7 Submit,Readiness passed,Assemble package; submit; track,"Final approver, Regulatory Affairs",Compliance,Submission acknowledged
+8 Decide and close,Regulator decision,Record decision; manage appeal; close,"Regulatory Affairs, Legal",Resolution and learning,Case closed

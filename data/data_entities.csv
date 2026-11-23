@@ -1,0 +1,20 @@
+Entity,Description,Data domain,Data owner (role),Steward (role),System of record,Classification,Retention
+Case,The encroachment case and its status,Case,Head of infrastructure protection,Case governance lead,Platform,Confidential,[10] years after closure
+CaseStageHistory,Each status or stage change,Case,Head of infrastructure protection,Case governance lead,Platform,Confidential,[10] years
+Party,"Violator, contractor, owner or subscriber",Party,Head of infrastructure protection,Data steward,Platform (reference to customer master),Confidential / personal,[10] years
+Asset,Protected asset affected,Asset,Asset owner,Asset data steward,Asset / GIS system,Confidential,Per asset policy
+Location,"Coordinates, area, city, corridor",Location,Asset owner,GIS steward,Asset / GIS system,Confidential,Per asset policy
+Evidence,"Photos, video, documents",Content,Head of infrastructure protection,Records manager,Document repository,Confidential,[10] years
+CostAssessment,Restoration and lost-benefit cost,Financial,Finance head,Finance steward,Platform,Confidential,[10] years
+CostRule,Rate tables and calculation rules,Reference,Finance head,Finance steward,Platform,Internal,"Versioned, [10] years"
+Claim,Financial claim raised for a case,Financial,Finance head,Finance steward,Platform,Confidential,[10] years
+InvoiceRef,Reference to invoice in finance system,Financial,Finance head,Finance steward,Finance system,Confidential,Per finance policy
+Payment,Payment received against a claim,Financial,Finance head,Finance steward,Finance system (reference held),Confidential,Per finance policy
+Submission,Case package sent to regulator,Regulatory,Regulatory Affairs head,Regulatory steward,Platform,Confidential,[10] years
+Decision,Regulator decision and documents,Regulatory,Regulatory Affairs head,Regulatory steward,Platform,Confidential,[10] years
+Appeal,Objection and its outcome,Regulatory,Legal head,Legal steward,Platform,Confidential,[10] years
+Permit,Excavation or work permit reference,Reference,Permit registry owner,Permit steward,Permit registry,Internal,Per registry
+SLAPolicy,Stage SLAs and escalation matrix,Reference,Business owner,Process steward,Platform,Internal,Versioned
+User / Role,"Users, roles and delegations",Security,Security head,Access governance lead,Identity provider,Internal,Life of account + [x] years
+AuditEvent,Immutable log of actions,Security,Security head,Audit lead,Platform audit store,Restricted,[10] years
+ReferenceCode,"Code lists (case type, asset type, status, violation type)",Reference,Data governance council,Reference data steward,Platform,Public / internal,Versioned

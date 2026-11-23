@@ -1,0 +1,13 @@
+ID,Rule,Type,Source,Enforced by
+BRL-01,A case cannot move to Assessment until all mandatory fields and at least one geotagged photo are present.,Constraint,Policy,C05
+BRL-02,A creator cannot approve their own case (separation of duties).,Constraint,Governance,"C02, C11"
+BRL-03,Cost = sum of restoration items at current rate table + lost-benefit calculation; rate tables are versioned.,Computation,Tariff policy,C04
+BRL-04,An approved claim is sent to the finance system within [1] working day.,Time rule,Finance policy,"C06, C08"
+BRL-05,Invoices must be issued within [12] days of request; breaches escalate to the supervisor.,Time rule,Finance policy,C08
+BRL-06,Unpaid claims escalate to Regulatory Affairs when the collection period of [x] days expires.,Time rule,Regulation / policy,C08
+BRL-07,A case cannot be submitted to the regulator unless the readiness checklist passes.,Constraint,Regulation,C05
+BRL-08,Approval authority depends on claim value and case type per the delegation matrix.,Authority,Governance,C02
+BRL-09,"Two cases with the same asset, location (within [x] m) and violator within [x] days are flagged as probable duplicates.",Inference,Data quality,C01
+BRL-10,A violator with [n] or more cases in [12] months is flagged as a repeat violator.,Inference,Policy,"C01, C09"
+BRL-11,Closed cases are read-only; corrections need an approved reopen with reason.,Constraint,Governance,"C01, C12"
+BRL-12,"Evidence is retained for [10] years or the regulator's period, whichever is longer.",Retention,Regulation,C15

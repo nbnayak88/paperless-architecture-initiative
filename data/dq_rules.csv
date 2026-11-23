@@ -1,0 +1,13 @@
+ID,Dimension,Rule,Applies to,Threshold,Action on failure,Owner
+DQ-01,Completeness,All mandatory case fields populated before stage change,Case,100%,Block stage change,Case governance lead
+DQ-02,Validity,"CaseType, AssetType, Status within code lists","Case, Asset",100%,Reject entry,Reference data steward
+DQ-03,Uniqueness,No duplicate CaseID; probable duplicates flagged,Case,0 duplicate IDs; flags reviewed in [2] days,Flag and review,Data steward
+DQ-04,Accuracy,Geotag within [x] m of recorded case location,Evidence,[95]%,Warn and require comment,GIS steward
+DQ-05,Integrity,AssetID exists in asset / GIS system,Case,100%,Reject entry,Asset data steward
+DQ-06,Consistency,ClaimAmount equals approved assessment,Claim,100%,Block claim,Finance steward
+DQ-07,Timeliness,Evidence captured within [24] h of detection,Evidence,[90]%,Report in KPI,Case governance lead
+DQ-08,Timeliness,Invoice issued within SLA,Claim,[95]%,Escalate,Finance steward
+DQ-09,Validity,National or tax ID format valid for country,Party,[98]%,Warn; correct within [5] days,Data steward
+DQ-10,Integrity,Payment postings reconcile to finance system,Payment,100%,Daily reconciliation exception report,Finance steward
+DQ-11,Consistency,Status transitions follow the allowed matrix,Case,100%,Block,Process steward
+DQ-12,Integrity,Evidence checksum matches stored file,Evidence,100%,Alert security,Records manager

@@ -1,0 +1,15 @@
+Stakeholder,Role in change,Concern (TOGAF),Power,Interest,Engagement approach
+Business owner (infrastructure protection),Sponsor / owner,"Fewer incidents, recovery of cost, compliance",High,High,Co-design; approve scope and priorities
+Business units / subsidiaries,Users and data providers,Common process without losing local needs,Medium,High,Working group; wave-based rollout
+Field officers,Primary users,"Simple mobile capture, works offline",Low,High,Field champions; pilot; short training
+Reviewers and approvers,Users,"Clear queues, decide with full context",Medium,High,Workshops; UAT
+Finance,Users and system owner (finance),"Correct invoicing, tax, reconciliation",High,Medium,Interface design sessions
+Collections,Users,Prioritised follow-up and escalation,Medium,High,Workshops; UAT
+Regulatory Affairs / Legal,Users and regulator liaison,"Accepted submissions, appeal handling",High,High,Early interface agreement with regulator
+Executives,Consumers of insight,"Trusted KPIs, trends",High,Medium,Dashboard reviews
+Enterprise architecture,Design authority,"Standards, reuse, no sprawl",High,High,"ADM governance, ADR reviews"
+Data owners / stewards,Data governance,"Quality, ownership, lineage",Medium,High,Data governance council
+Security and compliance,Assurance,"Cyber, privacy, residency",High,Medium,Security architecture review
+Delivery team and vendors,Builders,"Clear scope, stable requirements",Medium,High,Backlog refinement; change control
+Regulator (external),Receiver of submissions,"Complete, standard-format cases",High,Low,Via Regulatory Affairs
+Violators / contractors (external),Subject of claims,"Fair, transparent process",Low,Medium,Notices and appeal path via Legal

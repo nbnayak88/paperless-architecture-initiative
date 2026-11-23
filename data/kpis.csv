@@ -1,0 +1,16 @@
+ID,KPI,Definition / formula,Frequency,Owner,Target
+K-01,Total / open / closed cases,Count by status,Real time,Case governance lead,n/a
+K-02,Case closure rate,Closed cases / cases opened in period,Monthly,Business owner,[x]%
+K-03,Average detection-to-submission time,Mean days from DetectedAt to submission,Weekly,Business owner,[x] days
+K-04,Average approval turnaround,Mean time in approval stage,Weekly,Approver lead,[x] days
+K-05,Regulator first-time acceptance rate,Submissions accepted without return / all submissions,Monthly,Regulatory Affairs,[x]%
+K-06,Assessed vs approved cost,Sum assessed / sum approved,Monthly,Finance head,n/a
+K-07,"Claims issued (count, value)",Claims raised in period,Daily,Finance head,n/a
+K-08,Collection rate,Collected / invoiced,Monthly,Collections lead,[x]%
+K-09,Outstanding receivables,Invoiced less collected,Daily,Finance head,[x]
+K-10,Invoice issuance within SLA,Invoices within SLA / invoices due,Weekly,Finance head,[95]%
+K-11,SLA achievement,Stage completions within SLA / all,Monthly,Process steward,[90]%
+K-12,Repeat-violation rate,Repeat cases / all cases,Monthly,Business owner,Decrease
+K-13,Data quality score,Passed DQ checks / checks run,Monthly,Data steward,[98]%
+K-14,Mobile capture share,Cases created on mobile / all,Monthly,Change lead,[x]%
+K-15,Platform availability,Uptime / scheduled time,Monthly,Service owner,[99.5]%

@@ -1,0 +1,3 @@
+# One term per line. Any match in docs/ or data/ fails the build.
+# Put client, organisation, regulator, vendor-specific and personal names here (in the private engagement repo,
+# not in this public one, if the names themselves are confidential).

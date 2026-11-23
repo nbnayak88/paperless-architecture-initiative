@@ -1,0 +1,13 @@
+ID,Process,Level,Owner,Trigger,Output,Systems
+PR-01,Register encroachment case,L2,Case creator,Detection,Case record with evidence,"C13, C14, C01"
+PR-02,Validate and route case,L2,Reviewer,Case registered,Assigned case,"C03, C01"
+PR-03,Assess cost and lost benefit,L2,Reviewer,Case assigned,Cost assessment,C04
+PR-04,Approve case or assessment,L2,Approver,Approval requested,Decision,C02
+PR-05,Raise financial claim,L2,Finance,Case approved,Invoice,"C06, finance system"
+PR-06,Collect and follow up,L2,Collections,Invoice issued,Payment or escalation,"C06, C08"
+PR-07,Validate regulatory readiness,L2,Final approver,Cost approved,Ready or returned,C05
+PR-08,Submit to regulator,L2,Regulatory Affairs,Ready for submission,Acknowledged submission,C07
+PR-09,Manage decision and appeal,L2,Regulatory Affairs / Legal,Decision received,"Outcome, appeal record","C07, C02"
+PR-10,Close case,L2,Case owner,Financial and operational closure,Closed case,C01
+PR-11,Manage rules and reference data,L2,Administrator / data steward,Change request,Approved configuration,C03
+PR-12,Monitor performance,L2,Management,Schedule,Dashboards and actions,C09

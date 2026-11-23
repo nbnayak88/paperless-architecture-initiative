@@ -1,0 +1,15 @@
+Area,Standard,Notes
+Hosting,"On-premise, private cloud or in-country cloud region",Chosen by data-residency policy
+Identity,"Enterprise SSO (SAML or OIDC), MFA for privileged and external users",No local passwords
+Integration,"REST/JSON APIs, managed file transfer for bulk, event messaging for status",No point-to-point links
+Data at rest,Encryption with organisation-held keys,Field-level for personal data
+Data in transit,TLS 1.2 or higher,Mutual TLS for regulator link where required
+Database,Relational for transactions; lake or warehouse for analytics,Open formats for analytics storage
+Documents,Enterprise DMS with retention classes and legal hold,Checksums on upload
+Geospatial,Open geospatial standards (OGC services),Coordinate reference system set per country
+Mobile,Offline-first PWA or native app with encrypted cache,Remote wipe
+Observability,"Central logging, metrics, tracing, alerting",Feeds security monitoring
+Resilience,"Clustered tiers, replicated data, tested DR",RTO and RPO per NFR-011
+DevOps,"Infrastructure as code, CI/CD, automated tests","Environments: dev, test, UAT, pre-prod, prod"
+Accessibility,WCAG 2.1 AA,Tested before go-live
+Documentation,Docs-as-code in a versioned repository,Paperless Architecture Initiative

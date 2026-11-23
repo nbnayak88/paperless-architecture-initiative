@@ -1,0 +1,12 @@
+ID,Interface,From,To,Direction,Mode,Frequency,Data,Classification
+IF-01,Asset and location lookup,Asset / GIS system,Platform,In,API / service,On demand,"Asset ID, type, geometry",Confidential
+IF-02,Claim to invoice,Platform,Finance system,Out,API / messaging,Event,"Claim, party reference, tax code",Confidential
+IF-03,Invoice and payment status,Finance system,Platform,In,API / messaging,Event / daily,"Invoice number, payment",Confidential
+IF-04,Legacy case sync,Existing case systems,Platform,In,API / batch,Near real time then retire,"Open cases, history",Confidential
+IF-05,Permit lookup,Permit registry,Platform,In,API,On demand,Permit status,Internal
+IF-06,Customer reference,Customer / utility data platform,Platform,In,API / batch,Daily,Account reference,Confidential / personal
+IF-07,Regulator submission,Platform,Regulator portal,Out,Secure API / file,Event,"Case package, forms",Confidential
+IF-08,Regulator decision,Regulator portal,Platform,In,Secure API / file,Event / daily,"Acknowledgement, decision",Confidential
+IF-09,Authentication,Identity provider,Platform,In,SSO protocol,Per login,"Identity, roles",Internal
+IF-10,Notifications,Platform,E-mail / SMS gateway,Out,SMTP / API,Event,Message,Internal
+IF-11,Analytics feed,Platform,Warehouse / lake,Out,ETL / CDC,[15] min,"Case, claim, SLA facts",Confidential

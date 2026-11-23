@@ -1,0 +1,14 @@
+ID,Domain,Name,Statement,Rationale,Implications
+P-B1,Business,"One case, one record",Every encroachment case has a single authoritative record.,Removes conflicting versions and rework.,Retire parallel registers; define one case identifier.
+P-B2,Business,Process before tool,"Standardise the process first, then automate it.",Automating a broken process locks in the problem.,Joint working group agrees process before configuration.
+P-B3,Business,Evidence at the source,Evidence is captured at the moment and place of detection.,Evidence quality drops with time.,"Mobile, offline-capable capture."
+P-D1,Data,Data is an enterprise asset,Each data entity has a named owner and steward.,Accountability drives quality.,Data governance council; ownership in the data dictionary.
+P-D2,Data,System of record stays put,Master data remains in its system of record; the platform holds references and snapshots.,Avoids duplicate masters and reconciliation.,Integrate by reference; no re-keying of asset or finance master data.
+P-D3,Data,Quality at entry,"Validate when data is captured, not when it is reported.",Cheaper and more reliable.,"Mandatory fields, reference lists and rules in the capture step."
+P-D4,Data,Protect by classification,Controls follow the data classification.,Proportionate protection.,Classify every entity and attribute; field-level protection for personal data.
+P-A1,Application,Configure before code,"Rules, SLAs, cost tables and checklists are configuration.",Adapts to each country without releases.,Rules engine and configuration governance.
+P-A2,Application,Integrate through one layer,All system exchange goes via the integration layer.,Avoids point-to-point sprawl.,"Standard connectors, monitoring and error handling."
+P-A3,Application,"Reuse, buy, then build","Prefer existing enterprise platforms, then products, then custom code.",Lower cost and risk.,Fit-gap against existing platforms before build.
+P-T1,Technology,Secure and sovereign by design,"Security and data residency are design inputs, not afterthoughts.",Sensitive evidence and personal data.,In-country hosting option; encryption; least privilege.
+P-T2,Technology,Open standards,"Use open, documented standards and APIs.",Avoids lock-in.,"REST/JSON, standard identity protocols."
+P-T3,Technology,Paperless by default,"Every artefact is created, reviewed and approved online.","Speed, traceability, no version drift.",Artefacts in a versioned repository; approvals by pull request.

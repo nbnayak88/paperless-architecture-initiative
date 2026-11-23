@@ -1,0 +1,16 @@
+ID,Component,Layer,ABB (what),SBB options (examples only),Key responsibilities
+C01,Case Management,Application,Case register and record services,Workflow suite; low-code platform; custom service,"Master case record, parties, status, duplicates"
+C02,Workflow & Approval Engine,Application,Stage gates and tasks,BPM suite; workflow engine,"Tasks, approvals, delegation, return for correction"
+C03,Rules Engine & Configuration,Application,"Routing, SLA and checklist rules",Rules engine; configuration tables,"Classification, routing, versioned configuration"
+C04,Cost & Lost-Benefit Engine,Application,Calculation service,Rules or calculation service,"Rate tables, calculations, regulator form data"
+C05,Regulatory Readiness Validator,Application,Checklist validation,Rules engine,Blocks incomplete cases
+C06,Claims & Collections,Application,Claim lifecycle,Platform module or custom service,"Claims, follow-up, aging, escalation"
+C07,Regulator Gateway,Integration,Submission and decision exchange,API gateway; managed file transfer,"Package assembly, submission, acknowledgement, decisions"
+C08,"SLA, Escalation & Notification",Application,Timers and messaging,Scheduler; notification service,"SLA clocks, escalation, multi-channel alerts"
+C09,Reporting & Analytics,Application,KPI and dashboards,BI tool; warehouse or lake,"Dashboards, scheduled reports, drill-down"
+C10,Integration Layer,Integration,Secure exchange and data quality,API gateway; ESB or iPaaS; ETL,"Interfaces, transformation, DQ, monitoring"
+C11,Identity & Security,Cross-cutting,"Authentication, authorisation, encryption",Directory and SSO; KMS; SIEM,"RBAC, MFA, keys, security monitoring"
+C12,Audit Service,Cross-cutting,Immutable audit,Append-only store,Audit trail of every action
+C13,Mobile App,Presentation,Field capture,PWA or native app,"Offline capture, geotagging, sync"
+C14,Web Portal,Presentation,Role-based UI,Enterprise portal or SPA,"Screens, map view, embedded dashboards, notifications"
+C15,Document Repository,Data,Evidence and document store,Enterprise DMS,"Storage, retention, document audit"

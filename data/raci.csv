@@ -1,0 +1,14 @@
+Activity,Business owner,Business analyst,Enterprise architect,Data steward,Security,Finance,Delivery lead
+Approve scope and priorities,A,R,C,C,C,C,I
+Elicit and document requirements,A,R,C,C,C,C,I
+Approve requirements baseline,A,R,C,C,C,C,I
+Define architecture principles and ADRs,C,C,A/R,C,C,I,C
+"Define data entities, glossary and DQ rules",C,R,C,A/R,C,C,I
+Define interfaces and integration patterns,C,C,A,C,C,R,R
+Security and privacy design review,I,I,C,C,A/R,I,C
+Configure and build,I,C,C,C,C,C,A/R
+Test and UAT,A,R,I,C,C,C,R
+Compliance review at gates,I,C,A/R,C,R,I,C
+Go-live decision,A,C,C,C,C,C,R
+Benefit tracking,A/R,C,I,I,I,C,I
+Change control,A,R,C,C,C,C,R
