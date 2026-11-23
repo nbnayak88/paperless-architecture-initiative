@@ -1,4 +1,4 @@
-# Data Architecture and Management (TOGAF Phase C and DAMA-DMBOK2)
+# Data Architecture (Phase C)
 
 > **In brief.** Data is treated as an asset. This chapter gives the entity model, dictionary and the eleven DAMA-DMBOK2 knowledge areas applied to the solution.
 

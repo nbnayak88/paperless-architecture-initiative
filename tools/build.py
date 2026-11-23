@@ -115,8 +115,9 @@ def sidebar(active):
         pt = CMAP.get(n, ["", "", ""])[2]
         if pt != part:
             li += f'<div class="sidehead">{e(pt)}</div>'; part = pt
-        li += f'<a class="{"on" if h==active else ""}" href="{h}"><i>{n if n!="00" else "·"}</i>{e(t.split(" (")[0] if len(t)>38 else t)}</a>'
+        li += f'<a class="{"on" if h==active else ""}" href="{h}"><i>{n if n!="00" else "·"}</i>{e(t)}</a>'
     return f'<aside class="side">{li}<div class="sidehead">Also online</div><a href="deck.html"><i>▶</i>Slide deck</a><a href="workbook.html"><i>▦</i>Workbook</a></aside>'
+NOTES = '<div class="notes"><h4>Notes</h4><div class="nl"></div><div class="nl"></div><div class="nl"></div><div class="nl"></div></div>'
 def ctx(n):
     r = CMAP.get(n)
     if not r or n == "00": return ""
@@ -129,10 +130,10 @@ for i, (f, out, n, t) in enumerate(chapters):
     md = markdown.Markdown(extensions=["tables", "fenced_code", "toc", "sane_lists"], extension_configs={"toc": {"toc_depth": "2-3"}})
     body = md.convert(txt)
     body = re.sub(r"<h1[^>]*>.*?</h1>", "", body, count=1, flags=re.S)
-    prev = f'<a class="pn" href="{chapters[i-1][1]}">← {e(chapters[i-1][3][:40])}</a>' if i else "<span></span>"
-    nxt = f'<a class="pn r" href="{chapters[i+1][1]}">{e(chapters[i+1][3][:40])} →</a>' if i < len(chapters) - 1 else "<span></span>"
+    prev = f'<a class="pn" href="{chapters[i-1][1]}">← {e(chapters[i-1][3])}</a>' if i else "<span></span>"
+    nxt = f'<a class="pn r" href="{chapters[i+1][1]}">{e(chapters[i+1][3])} →</a>' if i < len(chapters) - 1 else "<span></span>"
     toc = f'<details class="otp"><summary>On this page</summary>{md.toc}</details>' if len(md.toc_tokens) > 2 else ""
-    main = f'<main class="doc"><div class="crumb">Chapter {n if n!="00" else "0"} · <a href="https://github.com/{REPO}/edit/main/docs/{f}" target="_blank" rel="noopener">Edit this page online ↗</a></div><h1>{e(t)}</h1>{ctx(n)}{toc}{body}<div class="pnav">{prev}{nxt}</div></main>'
+    main = f'<main class="doc"><div class="crumb">Chapter {n if n!="00" else "0"} · <a href="https://github.com/{REPO}/edit/main/docs/{f}" target="_blank" rel="noopener">Edit this page online ↗</a></div><h1>{e(t)}</h1>{ctx(n)}{toc}{body}{NOTES}<div class="pnav">{prev}{nxt}</div></main>'
     open(f"{SITE}/{out}", "w", encoding="utf-8").write(layout(t, f'<div class="wrap">{sidebar(out)}{main}</div>', "doc"))
 
 # ---------------------------------------------------------------- stats

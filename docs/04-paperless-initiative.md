@@ -1,4 +1,4 @@
-# Paperless Architecture Initiative
+# Paperless Architecture Initiative (Preliminary Phase)
 
 > **In brief.** The operating model of the practice itself: every artefact is plain text in a repository and published online, so nothing is uploaded or downloaded.
 

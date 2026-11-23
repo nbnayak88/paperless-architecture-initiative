@@ -1,4 +1,4 @@
-# Business Architecture (TOGAF Phase B)
+# Business Architecture (Phase B)
 
 > **In brief.** The business is described as capabilities, one end-to-end value stream, services and rules. Read this chapter to see what the organisation must be able to do, independent of any system.
 

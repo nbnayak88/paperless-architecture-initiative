@@ -1,4 +1,4 @@
-# Requirements Specification (BABOK and TOGAF Requirements Management)
+# Requirements Specification (Requirements Management)
 
 > **In brief.** The requirement register is the contract between business and delivery. Each requirement is typed, prioritised, testable and traced to an objective.
 

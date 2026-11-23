@@ -1,4 +1,4 @@
-# Implementation Governance and Change Management (TOGAF Phases G and H)
+# Governance and Change (Phases G and H)
 
 > **In brief.** Control after the decision: governance, RACI, architecture contract, compliance checks, KPIs and managed change.
 

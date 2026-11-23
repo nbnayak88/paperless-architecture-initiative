@@ -1,4 +1,4 @@
-# Technology Architecture (TOGAF Phase D)
+# Technology Architecture (Phase D)
 
 > **In brief.** The technology view: standards, deployment, resilience, security and the roadmap that keep the platform available, secure and affordable.
 

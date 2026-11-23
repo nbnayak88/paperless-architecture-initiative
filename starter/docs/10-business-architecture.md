@@ -1,4 +1,4 @@
-# Business Architecture
+# Business Architecture (Phase B)
 
 *TOGAF Phase B. Starter: replace this guidance with your content.*
 

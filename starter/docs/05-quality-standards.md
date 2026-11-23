@@ -1,4 +1,4 @@
-# Quality Standards
+# Quality Standards (Preliminary Phase)
 
 *BA guild practice. Starter: replace this guidance with your content.*
 

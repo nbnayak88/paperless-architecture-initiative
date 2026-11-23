@@ -1,4 +1,4 @@
-# Business Architecture Guild (BIZBOK®)
+# Business Architecture Guild, BIZBOK® (Phase B)
 
 > **In brief.** The Business Architecture Guild's BIZBOK Guide applied: ten domains, nine blueprints, the practice guide, alignment with IT architecture, and a worked ten-element example.
 

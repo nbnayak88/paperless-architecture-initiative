@@ -1,4 +1,4 @@
-# Strategy Analysis
+# Opportunities and Solutions (Phase E)
 
 *Gaps, options and risks. Starter: replace this guidance with your content.*
 

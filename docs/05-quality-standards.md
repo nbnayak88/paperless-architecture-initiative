@@ -1,4 +1,4 @@
-# Quality Standards: Gates and Checklists
+# Quality Standards (Preliminary Phase)
 
 > **In brief.** Quality is built in. Gates G0 to G9, definitions of ready and done, templates and checklists keep every artefact reviewable.
 

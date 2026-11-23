@@ -1,4 +1,4 @@
-# Architecture Vision (TOGAF Preliminary and Phase A)
+# Architecture Vision (Phase A)
 
 > **In brief.** The platform exists to give every unit one governed, auditable view of encroachment cases. This chapter sets the vision, objectives, scope, principles and value proposition that every later chapter traces back to.
 

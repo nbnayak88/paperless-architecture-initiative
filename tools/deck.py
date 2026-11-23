@@ -3,9 +3,10 @@ def make_slides(D, stats):
     def cut(s, n): s = str(s); return s if len(s) <= n else s[:n-1].rstrip() + "…"
     def sl(inner, cls=""): return f'<section class="slide {cls}"><div class="sl">{inner}</div></section>'
     def page(k, title, inner, cls=""): return sl(f'<div class="k">{e(k)}</div><h2>{e(title)}</h2>{inner}', cls)
-    def tbl(name, cols, limit=None, trunc=None, filt=None):
+    def tbl(name, cols, limit=None, trunc=None, filt=None, start=0):
         c, rows = D[name]
         if filt: rows = [r for r in rows if r[c.index(filt[0])] == filt[1]]
+        rows = rows[start:]
         if limit: rows = rows[:limit]
         idx = [c.index(x) for x in cols]
         out = [[cut(r[i], (trunc or {}).get(c[i], 90)) for i in idx] for r in rows]
@@ -82,7 +83,8 @@ def make_slides(D, stats):
     S.append(page("9P4V Framework", "Vision, Value, Victory, Venture: the transformation spine",
         '<div class="cols" style="grid-template-columns:repeat(4,1fr);align-items:start">' + "".join(f'<div class="box"><h4>{e(r[0])} {e(r[1])}</h4><p style="font-size:1.5cqw"><i>{e(r[2])}</i></p><p style="font-size:1.4cqw"><b>{e(r[4])}</b></p><p style="font-size:1.2cqw">{e(r[5])}</p></div>' for r in sp) + '</div><p style="font-size:1.4cqw">Venture feeds the next Vision. 12 streams are the lenses; industry is the context.</p>'))
     S.append(page("9P4V Framework", "Nine pillars", tbl("p4v_pillars", ["Pillar","Group","Core question","Typical measure"], 9, {"Core question":60,"Typical measure":40})))
-    S.append(page("9P4V Framework", "The 18-stage journey", tbl("p4v_stages", ["Stage","Name","Deliverable","Position"], 18, {"Deliverable":60})))
+    S.append(page("9P4V Framework", "The 18-stage journey: stages 1 to 9", tbl("p4v_stages", ["Stage","Name","Deliverable","Position"], 9, {"Deliverable":60})))
+    S.append(page("9P4V Framework", "The 18-stage journey: stages 10 to 18", tbl("p4v_stages", ["Stage","Name","Deliverable","Position"], 9, {"Deliverable":60}, None, 9)))
     S.append(page("9P4V Framework", "Applied Architecture Score and levels", '<div class="cols" style="grid-template-columns:1fr 1fr"><div class="box">' + tbl("p4v_score", ["Dimension","Weight %"], 10, {}) + '</div><div class="box">' + tbl("p4v_levels_score", ["Score","Capability level"], 5, {}) + '</div></div>'))
     stm = D["streams"][1]
     S.append(page("Reusable template", "Twelve architecture streams",

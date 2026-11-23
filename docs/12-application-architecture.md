@@ -1,4 +1,4 @@
-# Application Architecture (TOGAF Phase C)
+# Application Architecture (Phase C)
 
 > **In brief.** The application view: how components, interfaces and key design decisions deliver the requirements, built by configuration before code.
 

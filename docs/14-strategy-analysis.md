@@ -1,4 +1,4 @@
-# Strategy Analysis (BABOK) and Opportunities (TOGAF Phase E)
+# Opportunities and Solutions (Phase E)
 
 > **In brief.** The case for change: current state, target state, gaps, root causes, options, risks and the business case, with success measures to prove it later.
 

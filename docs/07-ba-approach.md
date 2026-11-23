@@ -1,4 +1,4 @@
-# Business Analysis Approach (BABOK v3)
+# Business Analysis Approach (Requirements Management)
 
 > **In brief.** Business analysis follows BABOK v3: a planned approach, a stakeholder-led elicitation plan, typed requirements and full traceability from need to test.
 

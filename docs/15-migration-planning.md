@@ -1,4 +1,4 @@
-# Opportunities, Solutions and Migration Planning (TOGAF Phases E and F)
+# Migration Planning (Phase F)
 
 > **In brief.** How the target is reached: work packages, transition architectures, roadmap, testing, cutover, training and benefit tracking.
 

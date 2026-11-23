@@ -1,4 +1,4 @@
-# Application and Integration Architecture
+# Application Architecture (Phase C)
 
 *TOGAF Phase C. Starter: replace this guidance with your content.*
 

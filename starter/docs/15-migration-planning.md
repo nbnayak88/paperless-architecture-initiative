@@ -1,4 +1,4 @@
-# Migration Planning
+# Migration Planning (Phase F)
 
 *TOGAF Phases E and F. Starter: replace this guidance with your content.*
 

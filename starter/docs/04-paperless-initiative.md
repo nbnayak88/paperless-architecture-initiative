@@ -1,4 +1,4 @@
-# Paperless Way of Working
+# Paperless Architecture Initiative (Preliminary Phase)
 
 *Docs-as-code. Starter: replace this guidance with your content.*
 
