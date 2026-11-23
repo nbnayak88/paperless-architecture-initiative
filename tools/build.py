@@ -88,7 +88,7 @@ def macro(m):
 CSS = open("tools/site.css", encoding="utf-8").read()
 def layout(title, body, active, sidebar="", extra_head="", cls=""):
     nav = "".join(f'<a href="{h}" class="{"on" if active==k else ""}">{t}</a>' for k, h, t in
-                  [("home","index.html","Home"),("doc","00-about.html","Document"),("deck","deck.html","Deck"),("wb","workbook.html","Workbook")])
+                  [("home","index.html","Home"),("doc","00-about.html","Document"),("deck","deck.html","Deck"),("wb","workbook.html","Workbook"),("hb","handbook.html","Handbook")])
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)} · {e(PROG)}</title><link rel="icon" href="assets/favicon.png"><style>{CSS}</style>{extra_head}</head>
 <body class="{cls}"><header class="top"><a class="brand" href="index.html"><img src="assets/logo.png" alt="SuccessLabs Academy logo"><span><b>{e(PROG)}</b><small>{e(CFG["org"])}</small></span></a>
@@ -136,6 +136,18 @@ for i, (f, out, n, t) in enumerate(chapters):
     main = f'<main class="doc"><div class="crumb">Chapter {n if n!="00" else "0"} · <a href="https://github.com/{REPO}/edit/main/docs/{f}" target="_blank" rel="noopener">Edit this page online ↗</a></div><h1>{e(t)}</h1>{ctx(n)}{toc}{body}{NOTES}<div class="pnav">{prev}{nxt}</div></main>'
     open(f"{SITE}/{out}", "w", encoding="utf-8").write(layout(t, f'<div class="wrap">{sidebar(out)}{main}</div>', "doc"))
 
+# ---------------------------------------------------------------- handbook (verbatim, own tab)
+if os.path.exists("handbook/handbook.md"):
+    hmd = markdown.Markdown(extensions=["tables", "sane_lists", "toc"], extension_configs={"toc": {"toc_depth": "1-2"}})
+    hbody = hmd.convert(open("handbook/handbook.md", encoding="utf-8").read())
+    side = "".join(f'<a href="#{t["id"]}"><i>·</i>{e(re.sub(r"<[^>]+>", "", t["name"]))}</a>' for t in hmd.toc_tokens)
+    pdf = "handbook.pdf" if os.path.exists("handbook/SuccessLabs_Global_Architect_Handbook.pdf") else ""
+    bar = ('<div class="hbbar"><span>SuccessLabs Academy · Global Architect Handbook · Edition 1.0</span>' +
+           (f'<a class="btn" href="{pdf}" download>Download as PDF</a>' if pdf else "") + '<button class="btn" onclick="window.print()">Print</button></div>')
+    hmain = f'<main class="doc hb">{bar}{hbody}<div class="notes"><h4>Notes</h4><div class="nl"></div><div class="nl"></div><div class="nl"></div><div class="nl"></div></div></main>'
+    open(f"{SITE}/handbook.html", "w", encoding="utf-8").write(layout("Global Architect Handbook", f'<div class="wrap"><aside class="side"><div class="sidehead">Handbook</div>{side}</aside>{hmain}</div>', "hb"))
+    if pdf: shutil.copy("handbook/SuccessLabs_Global_Architect_Handbook.pdf", f"{SITE}/handbook.pdf")
+
 # ---------------------------------------------------------------- stats
 def n(name): return len(D[name][1])
 req = D["requirements"][1]
@@ -145,7 +157,8 @@ stats = [(len(D["streams"][1]), "architecture streams"), (len(D["togaf_concepts"
 # ---------------------------------------------------------------- home
 cards = [("Document", "00-about.html", f"Business requirements and high-level architecture, {len(chapters)} chapters aligned to TOGAF, BABOK and DAMA-DMBOK2, with all 12 architecture streams.", "Read"),
          ("Deck", "deck.html", "Slide deck in the browser. Arrow keys to move, F for full screen, O for overview.", "Present"),
-         ("Workbook", "workbook.html", "Registers and matrices you can search, sort and filter, with a live dashboard.", "Explore")]
+         ("Workbook", "workbook.html", "Registers and matrices you can search, sort and filter, with a live dashboard.", "Explore"),
+         ("Handbook", "handbook.html", "The SuccessLabs Academy Global Architect Handbook, read online. A PDF copy is available on the page.", "Read")]
 home = f"""<main class="home"><section class="hero"><img src="assets/logo.png" alt="SuccessLabs Academy logo"><div><h1>{e(PROG)}</h1>
 <p class="lead">Architecture created, reviewed, approved and used <b>online</b>, from one versioned source. Nothing to upload. Nothing to download.</p>
 <p class="sub">Reference subject: <b>{e(CFG["subject"])}</b>. {e(CFG["tagline"])}</p></div></section>
