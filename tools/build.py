@@ -185,5 +185,6 @@ open(f"{SITE}/deck.html", "w", encoding="utf-8").write(layout("Deck", deck, "dec
 
 # ---------------------------------------------------------------- data copy + housekeeping
 shutil.rmtree(f"{SITE}/data", ignore_errors=True); shutil.copytree("data", f"{SITE}/data")
+shutil.rmtree(f"{SITE}/assets", ignore_errors=True); shutil.copytree("assets", f"{SITE}/assets")
 open(f"{SITE}/.nojekyll", "w").close()
 print(f"built {len(chapters)} chapters, deck ({len(slides)} slides), workbook ({len(sheets)} sheets) -> {SITE}/")
