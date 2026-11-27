@@ -26,6 +26,10 @@ jobs:
       - name: Check for broken internal links and client terms
         run: python tools/check.py
       - uses: actions/configure-pages@v5
+      - name: Apply and validate SLA sticky certification CTA v2
+        run: |
+          python3 tools/sla-cta/inject.py site
+          python3 tools/sla-cta/inject.py site --check
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
